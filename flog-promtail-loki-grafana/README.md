@@ -30,9 +30,6 @@ Grafana allows anonymous read-only access for the demo. If you want to edit dash
 
 Grafana auto-loads a dashboard named `Flog Traffic Overview` in the `Demo` folder. It includes:
 
-- Request volume over time by HTTP status code.
-- Current log throughput.
-- Traffic mix by HTTP method.
 - A live log stream from Loki.
 
 If you want to explore manually in Grafana Explore, use this query:
@@ -54,3 +51,11 @@ Remove Grafana and Loki persisted data and start clean with:
 ```bash
 docker compose down -v
 ```
+
+## Customization
+
+
+Consider adding the following panels to the Grafana dashboard for more insights:
+- Request volume over time by HTTP status code.
+- Current log throughput.
+- Traffic mix by HTTP method.
